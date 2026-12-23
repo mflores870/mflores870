@@ -4,7 +4,7 @@
 
 Welcome to my GitHub! I'm an IT professional passionate about cloud computing, cybersecurity, networking, and solving technical problems.
 
-I'm currently building my technical skills through hands-on projects, coursework, and professional development.
+I document guided cloud and cybersecurity labs, including configuration decisions, evidence, and troubleshooting notes.
 
 ## 👩‍💻 About Me
 
@@ -40,7 +40,7 @@ I'm currently building my technical skills through hands-on projects, coursework
 
 ## 🏅 Credentials & Professional Development
 
-- 🏅 **Microsoft Introduction to Datacenters — Course Graduate**
+- 🏅 **Microsoft Learn — Introduction to Datacenters (completed)**
 - 🏅 **IBM SkillsBuild — Data Literacy**
 - 🛡️ **CompTIA Security+ — Studying**
 - ☁️ **AWS Cloud Practitioner — Studying**
@@ -48,23 +48,28 @@ I'm currently building my technical skills through hands-on projects, coursework
 
 > Currently expanding my technical knowledge through coursework, hands-on labs, and certification preparation.
 
-## 🚀 Projects & Learning
+## 🚀 Featured Projects
 
-I'm working on documenting and publishing projects that demonstrate my technical skills.
+These guided coursework labs include redacted evidence and notes on what I practiced.
 
-### ☁️ AWS Cloud Infrastructure
-Hands-on experience with VPC networking, EC2 instances, security groups, and application load balancing.
+| Project | Skills demonstrated |
+|---|---|
+| [AWS VPC, EC2 & Load Balancing](https://github.com/mflores870/aws-vpc-ec2-alb-case-study) | VPC networking, launch templates, load balancing and Auto Scaling concepts |
+| [pfSense, Snort & Splunk Monitoring](https://github.com/mflores870/pfsense-snort-splunk-monitoring-lab) | Firewall logs, intrusion alerts and Splunk searches |
+| [VPC & Database Architecture](https://github.com/mflores870/aws-vpc-database-architecture) | Public and private subnets, EC2, security groups and MariaDB queries |
+| [Lambda & CloudWatch](https://github.com/mflores870/aws-lambda-cloudwatch-lab) | Serverless workflows and reviewing execution logs |
+| [S3 Cross-Region Replication](https://github.com/mflores870/aws-s3-cross-region-replication) | Object replication, versioning and recovery concepts |
+| [S3, Glue & Athena](https://github.com/mflores870/aws-s3-glue-athena-etl-lab) | CSV storage, catalog concepts and SQL queries |
 
-### 🌐 Networking & Subnetting
-Practicing subnetting, CIDR notation, IP addressing, and network troubleshooting.
+### More hands-on labs
 
-### 🔐 Cloud Security
-Exploring identity and access management, network security, and secure cloud configurations.
-
-### 🐍 Python Programming
-Developing programming fundamentals and exploring automation and data analysis.
-
-*Project repositories and documentation will be added as they are completed.*
+- [NAT Gateway](https://github.com/mflores870/aws-nat-gateway-lab)
+- [EC2 AMI](https://github.com/mflores870/aws-ec2-ami-lab)
+- [VPC Endpoint & S3 Lifecycle](https://github.com/mflores870/aws-vpc-endpoint-s3-lifecycle-lab)
+- [First VPC](https://github.com/mflores870/--aws-first-vpc-lab)
+- [First EC2 Instance](https://github.com/mflores870/aws-first-ec2-instance-lab)
+- [S3 Static Website](https://github.com/mflores870/aws-s3-static-website-lab)
+- [pfSense Firewall Rules](https://github.com/mflores870/pfsense-firewall-security-lab)
 
 ## 🎯 Career Goals
 
